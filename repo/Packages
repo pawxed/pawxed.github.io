@@ -57,3 +57,19 @@ Section: Tweaks
 MD5sum: 28618db5637e264b77a8d42de238a199
 SHA1: eda199267181bb7f8904b276ef9a42e1f08f0cc8
 SHA256: e3fe8e2ef3abf7cd0c4e05f2c1dfaad0f03f10418bf02e060a46a1b765cd71d9
+
+
+Package: com.imodcommission.26page
+Name: 26Page
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: imod_commission, pawxed
+Filename: ./debs/com.imodcommission.26page_1.0.1_iphoneos-arm64.deb
+Size: 10440
+Depends: mobilesubstrate
+Description: Makes scrolling same as iOS 26
+Author: imod_commission, pawxed
+Section: Tweaks
+MD5sum: c5fd5526fee58a03a1b01d472bbb29fc
+SHA1: c25e7f9f5f083d706c42593aca1ab78f2de02e34
+SHA256: 98f819433b885e4c893f3be9dc5db498934591d36f96547ea9d118e13c1eaf9f
